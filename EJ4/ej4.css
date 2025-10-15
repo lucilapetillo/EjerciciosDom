@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f8ec;
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  color: #4a8a63;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #a5d6a7;
+  margin-bottom: 15px;
+  width: 200px;
+}
+
+li {
+  background-color: #c8e6c9;
+  margin: 6px auto;
+  padding: 6px;
+  width: 220px;
+  border-radius: 6px;
+  list-style: none;
+}

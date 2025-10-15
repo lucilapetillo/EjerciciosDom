@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f8ec;
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  color: #4a8a63;
+}
+
+.acordeon-item {
+  background-color: #c8e6c9;
+  border-radius: 6px;
+  margin: 8px auto;
+  width: 300px;
+  text-align: left;
+  overflow: hidden;
+}
+
+.acordeon-titulo {
+  background-color: #81c784;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-weight: bold;
+}
+
+.acordeon-contenido {
+  display: none;
+  padding: 10px;
+  background-color: #dcedc8;
+}
+
+.activo .acordeon-contenido {
+  display: block;
+}

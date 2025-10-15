@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Kanban</title>
+  <link rel="stylesheet" href="ej10.css">
+</head>
+<body>
+  <h2>Mini Kanban</h2>
+
+  <div id="nueva-tarea">
+    <input type="text" id="input-tarea" placeholder="Nueva tarea...">
+    <button id="btn-agregar">Agregar</button>
+  </div>
+
+  <div class="tablero">
+    <div class="columna" data-estado="pendiente">
+      <h3>Pendiente</h3>
+      <div class="contenedor-tareas" id="pendiente"></div>
+    </div>
+
+    <div class="columna" data-estado="progreso">
+      <h3>En progreso</h3>
+      <div class="contenedor-tareas" id="progreso"></div>
+    </div>
+
+    <div class="columna" data-estado="hecho">
+      <h3>Hecho</h3>
+      <div class="contenedor-tareas" id="hecho"></div>
+    </div>
+  </div>
+
+  <script src="ej10.js"></script>
+</body>
+</html>

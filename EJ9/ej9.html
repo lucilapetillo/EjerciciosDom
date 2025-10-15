@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla dinámica con orden</title>
+  <link rel="stylesheet" href="ej9.css">
+</head>
+<body>
+  <h2>Tabla dinámica con orden</h2>
+
+  <form id="formulario">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="number" id="edad" placeholder="Edad" required>
+    <button type="submit">Agregar</button>
+  </form>
+
+  <table id="tabla">
+    <thead>
+      <tr>
+        <th data-columna="nombre">Nombre (invertir)</th>
+        <th data-columna="edad">Edad (invertir)</th>
+      </tr>
+    </thead>
+    <tbody>
+    </tbody>
+  </table>
+
+  <script src="ej9.js"></script>
+</body>
+</html>
